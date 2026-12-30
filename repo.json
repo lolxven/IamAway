@@ -1,0 +1,16 @@
+[
+  {
+    "Author": "lolxven",
+    "Name": "I Am Away",
+    "InternalName": "IAmAway",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Sends a custom tell back to people who message you while you're away from your PC.",
+    "Punchline": "Auto-replies to tells while you're away.",
+    "ApplicableVersion": "any",
+    "Tags": ["chat", "tell", "afk"],
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/lolxven/IamAway",
+    "DownloadLinkInstall": "https://github.com/lolxven/IamAway/releases/download/v1.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/lolxven/IamAway/releases/download/v1.0.0.0/latest.zip"
+  }
+]
