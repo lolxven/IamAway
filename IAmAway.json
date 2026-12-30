@@ -1,0 +1,8 @@
+{
+  "Author": "You",
+  "Name": "I Am Away",
+  "Punchline": "Auto-replies to tells while you're away.",
+  "Description": "Sends a custom tell back to people who message you while you're away from your PC.",
+  "ApplicableVersion": "any",
+  "Tags": ["chat", "tell", "afk"]
+}
